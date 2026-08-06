@@ -13,15 +13,15 @@
 ---
 
 - 🚀 Founder of **[AO Agents](https://www.aoagents.it/en)**
-- 🧑‍💻 Big coding agents fan (Claude Code, Codex, Copilot)
 - 🎓 MSc in AI @ USI Lugano · previously **Data Scientist**
+- 🧑‍💻 Big coding agents fan (Claude Code, Codex, Copilot)
 - 📍 Lugano (CH)
 
 ### 📌 Featured projects
 
 | Project | What it is |
 |---|---|
-| 📝 **[AO Agents](https://marketing.aoagents.it/login)** | My GenAI SaaS startup: autonomous agents generate structured, data-driven marketing reports (product live · code private) |
+| 📝 **[AO Agents](https://marketing.aoagents.it/login)** | My Agentic AI SaaS startup: agents for professional document workflows (product live · code private) |
 | 🩺 **[Physician vs LLM](https://github.com/Whitefield64/Comparing-Diagnostic-Reasoning-patterns-of-medical-specialist-and-LLMs)** | LLM-as-jury comparing how physicians and different LLMs reason through diagnoses, scored on an epistemic taxonomy |
 | 🌦️ **[MeteoSwiss STGNN](https://github.com/edolea/GraphDeepLearning-Postprocess)** | Spatiotemporal graph neural net for probabilistic postprocessing of MeteoSwiss wind forecasts (CRPS / MAE) |
 | 🔁 **[FlowReg](https://github.com/Whitefield64/FlowReg-ATMLproject-USI)** | From-scratch reproduction of a research paper: Neural ODE regularization for RL, benchmarked against a PPO baseline |
